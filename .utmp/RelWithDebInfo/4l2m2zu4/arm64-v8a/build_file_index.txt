@@ -1,0 +1,2 @@
+D:\Unity Projects\ARFoundation Codelab\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+D:\Unity Projects\ARFoundation Codelab\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
